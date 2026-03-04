@@ -1,2 +1,9 @@
-# Collab-file-system
-Collaborative file system for organizations that allows users to create, edit, and manage shared documents and presentation-style files in real time. Inspired by Google Docs and Google Slides, it focuses on backend architecture and data management rather than full real-time editing complexity. Uses MongoDB.
+# Realtime Collaborative Editor
+
+Collaborative file editor inspired by Google Docs, with custom user file system.
+
+Project was originally developed for university course by my friend and colleague Mihajlo Milanovic (https://github.com/Mihajlo-Milanovic) and me.
+
+This is a clone of the original repository: https://github.com/Mihajlo-Milanovic/RealTimeCollaborativeEditor.
+
+Cloned for personal use.
